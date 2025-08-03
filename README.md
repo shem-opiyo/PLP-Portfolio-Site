@@ -28,10 +28,7 @@ A modern, responsive portfolio website showcasing my skills, projects, and profe
   - CSS Variables
   - Responsive design (media queries)
   - Modern animations and transitions
-- **JavaScript**: 
-  - DOM manipulation
-  - Smooth scrolling
-  - Mobile menu toggle
+
 
 ### Libraries
 - Font Awesome (v6.4.0) for icons
